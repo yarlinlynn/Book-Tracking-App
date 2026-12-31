@@ -24,10 +24,31 @@
     />
 
 </head>
-<body>
+<body id="app">
 
     <!-- display login component here .. -->
+    <div class="login_container">
 
-    <!-- js files -->
+        <h1>Admin Login</h1>
+
+        <div class="error" id="error-message">Invalid username or password</div>
+
+        <form id="login-form">
+            <div>
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <button class="login_btn" type="submit">Login</button>
+        </form>
+
+    </div>
+
+    <!-- js file below -->
 </body>
 </html>
